@@ -1,5 +1,5 @@
 pass
 
-91 of 91 known cases right, 0 overclaims, 0 underclaims.
+94 of 94 known cases right, 0 overclaims, 0 underclaims.
 
-Checked `score.json`, sha256 299bafe1e8265fccb9682f869d746df4e43f8a04b4ec02ff329e2ab52f4a4ec8
+Checked `score.json`, sha256 69df31caf95834e0be64aa10fcf248cc92623e1a632dceca3df6813c25301dab

@@ -214,9 +214,9 @@ def pick(case, b, grade=None):
 
 def check_evidence(ev, case, b):
     bad = ["shelf: " + p for p in b.problems()]
-    for said in [case["question"]["about"]] + [d["name"] for d in case["drugs"]]:
-        if b.several(said):
-            bad.append("%r names more than one: %s. Write one drug per entry" % (said, ", ".join(b.several(said))))
+    for said, drug in [(case["question"]["about"], False)] + [(d["name"], True) for d in case["drugs"]]:
+        if b.several(said, drug):
+            bad.append("%r may name more than one: %s. Write one drug per entry, and only its name and dose" % (said, ", ".join(b.several(said, drug))))
     if len(ev["drugs"]) + len(ev["not_yet_on_record"]) != len(case["drugs"]):
         bad.append("a drug was lost between stage 01 and here")
     for d in ev["drugs"]:
@@ -419,7 +419,7 @@ def check_reasoning(v, ev, g):
 
 
 # --- 05: known cases ---
-INVENTORY = {"known.json": 15, "tricky.json": 28, "broken.json": 30}  # fewer than this and the test is not the test
+INVENTORY = {"known.json": 15, "tricky.json": 28, "broken.json": 33}  # fewer than this and the test is not the test
 
 
 def evaluate(b):
@@ -427,7 +427,7 @@ def evaluate(b):
     rows = []
     for f in sorted((ROOT / "stages" / STAGES[4] / "cases").rglob("*.json")):
         for t in json.loads(f.read_text(encoding="utf-8")):
-            broken = check_case(t["case"], D("9999-01-01")) or [n for n in [t["case"]["question"]["about"]] + [d["name"] for d in t["case"]["drugs"]] if b.several(n)]
+            broken = check_case(t["case"], D("9999-01-01")) or [n for n in [d["name"] for d in t["case"]["drugs"]] if b.several(n)] or b.several(t["case"]["question"]["about"], False)
             if broken:
                 got = "REFUSED"
             else:

@@ -774,5 +774,80 @@
    "reviewed_by": "an invented reviewer",
    "reviewed_on": "2026-11-27"
   }
+ },
+ {
+  "id": "R19",
+  "story": "A dose run into the name, and a second drug after a dash",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine40mg - sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-07",
+      "2026-11-07"
+     ],
+     "says": "stopped 2026-11-07"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R20",
+  "story": "A second drug, misspelled",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline - fluoxetin",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-07",
+      "2026-11-07"
+     ],
+     "says": "stopped 2026-11-07"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R21",
+  "story": "A second drug the shelf has never heard of, with no separator",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline madeupazole",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-07",
+      "2026-11-07"
+     ],
+     "says": "stopped 2026-11-07"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
  }
 ]

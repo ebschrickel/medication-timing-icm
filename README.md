@@ -39,7 +39,7 @@ The [second brain](second-brain/CONTEXT.md) holds seven clocks. Each quotes the 
 
 ## What has been tested, and what has not
 
-**The software.** On every run it re-proves 73 invented cases with known answers, including missing dates, late records and cases it must refuse. It then damages a copy of its own evidence eight ways, such as a changed label or an edited clock, and confirms each one is noticed. Two ways of counting have to agree before an answer comes out.
+**The software.** On every run it re-proves 76 invented cases with known answers, including missing dates, late records and cases it must refuse. It then damages a copy of its own evidence eight ways, such as a changed label or an edited clock, and confirms each one is noticed. Two ways of counting have to agree before an answer comes out.
 
 **Two outsiders tried to break it** before this version: an AI agent that had never seen it, and a second company's model reading the code. Both got it to say a washout was met when it was not, by editing evidence, by contradicting dates, or just by writing "fluoxetine 40 mg". Those holes are closed and most are now permanent tests. It guards against mistakes and drift, not against someone who sets out to forge a record.
 

@@ -32,7 +32,7 @@ BRAIN = ROOT / "second-brain"
 WORDS = re.compile(r'^- `([\w-]+)` > ([\w-]+): "(.+)"\s*$', re.M)
 # the label sections where timing rules live: their full text is kept, the rest only as fingerprints
 TIMING = {"boxed_warning", "contraindications", "warnings", "warnings_and_cautions", "precautions", "drug_interactions", "dosage_and_administration", "clinical_pharmacology", "pharmacokinetics"}
-FORMS = re.compile(r"(tab|cap|oral|daily|once|twice|weekly|monthly|extended|immediate|delayed|release|solution|inject|infusion|patch|dose|mcg|every|bedtime|morning|evening|night|food|water|last|for )")
+FORMS = re.compile(r"(tab|cap|oral|daily|once|twice|weekly|monthly|extended|immediate|delayed|release|solution|inject|infusion|patch|dose|mcg|every|generic|brand|extract|pill|liquid|strength|milligram|hydrochlor|sodium|mouth|injection|taken|needed|with|week|days|month|hour|bedtime|morning|evening|night|food|water|last|for )")
 KINDS = ("established washout", "estimated persistence", "surveillance window")
 
 
@@ -86,17 +86,24 @@ class Brain:
         s = flat(said).lower().replace("\u2019", "'")
         known = {key: [x.lower() for x in [key, d.get("label", key)] + d.get("also", [])] for key, d in self.names.items()}
         exact = [k for k, v in known.items() if s in v]
-        return exact or [k for k, v in known.items() if any(re.search(r"(?<!\w)%s(?!\w)" % re.escape(x), s) for x in v)]
+        return exact or [k for k, v in known.items() if any(re.search(r"(?<![^\W\d])%s(?![^\W\d])" % re.escape(x), s) for x in v)]
 
-    def several(self, said):
+    def several(self, said, drug=True):
         """The separate drugs in one entry, if there is more than one. A second drug must never vanish behind the first."""
-        s = flat(said).lower()
+        s = flat(said).lower().replace("\u2019", "'")
         if any(s == x.lower() for key, d in self.names.items() for x in [key, d.get("label", key)] + d.get("also", [])):
             return []
         parts = [p.strip(" ()") for p in re.split(r"[/+&;,]|\b(?:and|or|plus|with|then)\b", s)]
         parts = [p for p in parts if re.match(r"[a-z]{3}", p) and not FORMS.match(p)]
         shelf = self.names_in(said)
-        return shelf if len(shelf) > 1 else parts if len({self.name(p) or p for p in parts}) > 1 else []
+        if len(shelf) > 1 or len({self.name(p) or p for p in parts}) > 1:
+            return shelf if len(shelf) > 1 else parts
+        if shelf and drug:  # one drug recognised: every other word must be explained, or it may be a second drug, misspelled
+            for x in sorted([shelf[0], self.names[shelf[0]].get("label", "")] + self.names[shelf[0]].get("also", []), key=len, reverse=True):
+                s = s.replace(x.lower(), " ") if x else s
+            left = [x for x in re.findall(r"[^\W\d_]{4,}", s) if not FORMS.match(x)]
+            return shelf + left if left else []
+        return []
 
     def leads(self, said, topic):
         """Saved label text that names a drug the shelf has no clock for. A lead to read, never an answer."""
