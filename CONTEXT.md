@@ -1,32 +1,16 @@
-# The pipeline, and what each stage owes the next
+# The six stages, and what each owes the next
 
-Run `python -I _tools/validity.py` first, always. It grades every conclusion in
-`00_second-brain/conclusions/` and writes `00_second-brain/output/worklist.md`, which names the
-stages that have to run. A conclusion graded **current** needs no stage at all: answer from it.
+| Stage | You do | The script does | Leaves |
+|---|---|---|---|
+| [01 case](stages/01_case/CONTEXT.md) | turn the history into dates, blanks left blank | refuses impossible dates, and a stop date where the record gives none | `case.json` |
+| [02 evidence](stages/02_evidence/CONTEXT.md) | read what it found and what it lacks | looks at the live sources, picks the clocks | `evidence.json` |
+| [03 graph](stages/03_graph/CONTEXT.md) | nothing, unless it fails | ties drugs, clocks and sources together, with dates | `graph.jsonld` |
+| [04 reasoning](stages/04_reasoning/CONTEXT.md) | read the verdict | works out each clock two ways and compares | `verdicts.json` |
+| [05 evaluation](stages/05_evaluation/CONTEXT.md) | nothing, unless it fails | re-proves the reasoning on every known case | `score.json` |
+| [06 answer](stages/06_answer/CONTEXT.md) | write the short answer | writes the facts, checks your words | `answer.md` |
 
-| Stage | Reads | Writes |
-|---|---|---|
-| [01 evidence acquisition](stages/01_evidence-acquisition/CONTEXT.md) | the worklist, the sources shelf | fetched evidence, unverified |
-| [02 evidence verification](stages/02_evidence-verification/CONTEXT.md) | 01's output | the same evidence, each piece verified against its source or marked unverified |
-| [03 knowledge graph](stages/03_knowledge-graph/CONTEXT.md) | 02's output | triples with their two dates |
-| [04 temporal reasoning](stages/04_temporal-reasoning/CONTEXT.md) | 03's output | per-drug verdicts by category |
-| [05 evaluation](stages/05_evaluation/CONTEXT.md) | 04's output, the held-out cases | a score and the cases it got wrong |
-| [06 reporting](stages/06_reporting/CONTEXT.md) | 05's output | the answer, and what it does not cover |
+Start: `python3 _tools/icm.py new RUN`, where RUN is a short name with no patient details in it. Fill in the case. Then `python3 _tools/icm.py go RUN` runs every stage and stops at the first thing that needs you.
 
-A stage never keeps a private copy of a conclusion. One home per fact: the conclusions shelf. A
-private copy is a conclusion nobody can check.
+Each stage reads only the one before it, its own references, and the second brain. A stage refuses work that was edited after its check, so edit freely and run that stage again.
 
-**Budget.** Read the `CONTEXT.md` you are standing in, its own `references/`, and the previous
-stage's `output/`. Nothing else. Past about 8,000 tokens the stage is too big and should be split.
-
-## Grades a conclusion can have
-
-| Grade | Meaning | What it costs you |
-|---|---|---|
-| `current` | every source rechecked inside its own interval, nothing superseded | nothing; answer from it |
-| `stale` | a source passed its recheck date, or was superseded | re-run the stages it names |
-| `cannot tell` | a source could not be reached or verified | say so in the answer; do not guess |
-| `contested` | the evidence is current and an assumption or rival explanation is unresolved | say so in the answer, and name the open item |
-
-`contested` exists because a conclusion can rest on current, accurate evidence and still be wrong.
-Refreshing tells you when to re-ask. It does not tell you when to doubt.
+A finished run, on an invented patient, is in each stage's `output/example/`.

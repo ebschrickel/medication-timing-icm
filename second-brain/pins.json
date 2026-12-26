@@ -1,0 +1,100 @@
+{
+ "fda-2015-amiodarone": {
+  "evidence": "fda-2015-amiodarone/2015-03-24.json",
+  "version": "2015-03-24",
+  "accepted_by": "the builders",
+  "accepted_on": "2026-12-25",
+  "why": "read by hand; the quoted sentence is there",
+  "sha256": "cc911fb05e1b038fcffe0ff459e2ad9b4bcbd303d16e83b6c1d4870448e36e63"
+ },
+ "amiodarone-label": {
+  "evidence": "amiodarone-label/27_486567cd.json",
+  "version": "27",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "c073f833463b27844b620a7be0685f0c9c29f519142de56eb6b2fb84bcf0c0cf"
+ },
+ "harvoni-label": {
+  "evidence": "harvoni-label/21_f1a0c707.json",
+  "version": "21",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "be2765eb67bef155b852658e706a62d79790321a27dec515776ed498baf8b31e"
+ },
+ "paxlovid-label": {
+  "evidence": "paxlovid-label/12_448821a7.json",
+  "version": "12",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "fea19f6542687b3281967cf8db5ee985dd7989070d0e92c055c299116a9ac7a7"
+ },
+ "prozac-label": {
+  "evidence": "prozac-label/59_11b09fba.json",
+  "version": "59",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "e7bdb36dbfc441ddb4d95708d38818bd6358fe4abeb2d40b750e71da2a56297b"
+ },
+ "rifadin-label": {
+  "evidence": "rifadin-label/52_cf6e9be8.json",
+  "version": "52",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "a7bb9d001a78af5eb40f970d3d34dcdefd5074eb8cd55ba756be259c7b8da2f3"
+ },
+ "tysabri-label": {
+  "evidence": "tysabri-label/48_61e62b95.json",
+  "version": "48",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "d35667440962aef872d88028d15fe47ed3a0fd78d4fab0cf31fe53db49c8b744"
+ },
+ "zoloft-label": {
+  "evidence": "zoloft-label/7_45baa9ae.json",
+  "version": "7",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null,
+  "sha256": "4f19877486f8fd157dab1f1602cc2aca94ebb6a6c8967b39db23a0f921ad0a06"
+ },
+ "cordarone-2010": {
+  "evidence": "cordarone-2010/supplement-042.json",
+  "sha256": "92797a8e551dd20f027488098a71bd1f942d7fbf85a8ce4f7683e1c6c2ca18cb",
+  "version": "supplement 042, 2010",
+  "accepted_by": "the builders",
+  "accepted_on": "2026-12-26",
+  "why": "read by hand on 2026-12-25; the quoted words are there",
+  "before": null
+ },
+ "bettonte-2023": {
+  "evidence": "bettonte-2023/37278880_149fb3e7.json",
+  "sha256": "fa1b9d070c3efbae96985e59d101bd0d78d45042ad4fccda6801202a64531d5a",
+  "version": "37278880",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null
+ },
+ "imai-2008": {
+  "evidence": "imai-2008/18294328_22011ad8.json",
+  "sha256": "45c2bd6199e277673a45afcc7841413eb7f340191965baf2743ee876fcd4df16",
+  "version": "18294328",
+  "accepted_by": "the builders, as the first saved version",
+  "accepted_on": "2026-12-26",
+  "why": "every quoted sentence was found in it word for word; the clocks resting on it were reviewed by a physician on 2026-12-25",
+  "before": null
+ }
+}

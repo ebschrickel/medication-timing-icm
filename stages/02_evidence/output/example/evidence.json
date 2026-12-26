@@ -1,0 +1,102 @@
+{
+ "asked_on": "2026-11-27",
+ "question": {
+  "kind": "start",
+  "about": "phenelzine"
+ },
+ "topic": "phenelzine",
+ "reviewed_by": null,
+ "reviewed_on": null,
+ "drugs": [
+  {
+   "n": 1,
+   "name": "sertraline",
+   "shelf_name": "sertraline",
+   "says": "Sertraline stopped 11/2/26.",
+   "status": "stopped",
+   "span": [
+    "2026-11-02",
+    "2026-11-02"
+   ],
+   "known": "2026-11-02",
+   "clocks": [
+    {
+     "id": "sertraline-maoi",
+     "category": "established washout",
+     "lower": 14,
+     "upper": 14,
+     "known_from": "2025-07-24",
+     "advice": null,
+     "grade": "current",
+     "grade_why": "zoloft-label: confirmed 2026-12-26 against version 7",
+     "words": [
+      {
+       "source": "zoloft-label",
+       "section": "dosage_and_administration",
+       "quote": "at least 14 days must elapse after stopping ZOLOFT before starting an MAOI antidepressant",
+       "evidence": "zoloft-label/7_45baa9ae.json"
+      }
+     ]
+    }
+   ],
+   "known_only_later": [],
+   "newest_posted": "2025-07-24",
+   "other_questions": [],
+   "leads": []
+  },
+  {
+   "n": 2,
+   "name": "Prozac",
+   "shelf_name": "fluoxetine",
+   "says": "Prozac 20 mg on the August 19 medication list. Not on later lists. No stop noted.",
+   "status": "no stop recorded",
+   "span": [
+    "2026-08-19",
+    "2026-11-27"
+   ],
+   "known": "2026-08-19",
+   "clocks": [
+    {
+     "id": "fluoxetine-maoi",
+     "category": "established washout",
+     "lower": 35,
+     "upper": 35,
+     "known_from": "2026-01-14",
+     "advice": null,
+     "grade": "current",
+     "grade_why": "prozac-label: confirmed 2026-12-26 against version 59",
+     "words": [
+      {
+       "source": "prozac-label",
+       "section": "dosage_and_administration",
+       "quote": "at least 5 weeks should be allowed after stopping PROZAC before starting an MAOI intended to treat psychiatric disorders",
+       "evidence": "prozac-label/59_11b09fba.json"
+      }
+     ]
+    }
+   ],
+   "known_only_later": [],
+   "newest_posted": "2026-01-14",
+   "other_questions": [],
+   "leads": []
+  },
+  {
+   "n": 3,
+   "name": "azithromycin",
+   "shelf_name": null,
+   "says": "Finished azithromycin October 5.",
+   "status": "stopped",
+   "span": [
+    "2026-10-05",
+    "2026-10-05"
+   ],
+   "known": "2026-10-05",
+   "clocks": [],
+   "known_only_later": [],
+   "newest_posted": "",
+   "other_questions": [],
+   "leads": []
+  }
+ ],
+ "not_yet_on_record": []
+}

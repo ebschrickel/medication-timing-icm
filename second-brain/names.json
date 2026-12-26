@@ -1,0 +1,118 @@
+{
+ "fluoxetine": {
+  "id": "obo:CHEBI_5118",
+  "also": [
+   "prozac",
+   "sarafem"
+  ]
+ },
+ "sertraline": {
+  "id": "obo:CHEBI_9123",
+  "also": [
+   "zoloft"
+  ]
+ },
+ "amiodarone": {
+  "id": "obo:CHEBI_2663",
+  "also": [
+   "pacerone",
+   "cordarone",
+   "nexterone"
+  ]
+ },
+ "rifampin": {
+  "id": "obo:CHEBI_28077",
+  "also": [
+   "rifampicin",
+   "rifadin"
+  ]
+ },
+ "st-johns-wort": {
+  "id": "obo:NCBITaxon_65561",
+  "also": [
+   "st. john's wort",
+   "st john's wort",
+   "st johns wort",
+   "hypericum",
+   "hypericum perforatum"
+  ]
+ },
+ "natalizumab": {
+  "id": "obo:NCIT_C77862",
+  "also": [
+   "tysabri"
+  ]
+ },
+ "phenelzine": {
+  "id": "obo:CHEBI_8060",
+  "also": [
+   "nardil"
+  ]
+ },
+ "tranylcypromine": {
+  "also": [
+   "parnate"
+  ]
+ },
+ "isocarboxazid": {
+  "also": [
+   "marplan"
+  ]
+ },
+ "maoi": {
+  "label": "starting an MAO inhibitor antidepressant",
+  "also": [
+   "maoi antidepressant",
+   "mao inhibitor"
+  ],
+  "members": [
+   "phenelzine",
+   "tranylcypromine",
+   "isocarboxazid"
+  ]
+ },
+ "harvoni": {
+  "also": [
+   "ledipasvir/sofosbuvir",
+   "ledipasvir-sofosbuvir"
+  ]
+ },
+ "epclusa": {
+  "also": [
+   "sofosbuvir/velpatasvir",
+   "sofosbuvir-velpatasvir"
+  ]
+ },
+ "vosevi": {
+  "also": [
+   "sofosbuvir/velpatasvir/voxilaprevir"
+  ]
+ },
+ "sofosbuvir-combination": {
+  "label": "starting sofosbuvir with another antiviral",
+  "also": [
+   "sofosbuvir combination"
+  ],
+  "members": [
+   "harvoni",
+   "epclusa",
+   "vosevi"
+  ]
+ },
+ "nirmatrelvir": {
+  "id": "obo:CHEBI_170007",
+  "label": "starting Paxlovid",
+  "also": [
+   "paxlovid",
+   "nirmatrelvir/ritonavir"
+  ]
+ },
+ "pml": {
+  "id": "obo:MONDO_0016318",
+  "label": "PML on a brain MRI",
+  "also": [
+   "progressive multifocal leukoencephalopathy",
+   "brain mri"
+  ]
+ }
+}

@@ -5,7 +5,6 @@ description: {the claim in one line}
 valid_as_of: {YYYY-MM-DD}
 recheck_after: {YYYY-MM-DD}
 sources: {source-id, source-id}
-stages: {01, 05}
 ---
 
 # {The claim, as a sentence that could be false}

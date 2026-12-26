@@ -1,65 +1,56 @@
-# Medication timing: what still matters, and what does not
+# Medication timing: does a stopped drug still matter?
 
-A working method, not a paper. Given a patient's medication history, it decides which stopped drugs
-can still matter today, which cannot, and which it cannot tell about, and it says which of those
-three it is in words that do not blur together.
+A medication list shows what someone takes. It rarely shows what they stopped, and a stopped drug can still act. Fluoxetine is off the list on Monday, and an MAO inhibitor started on Tuesday can still set off a fatal reaction.
 
-**Fork it and run it.** One agent, any model that can read files. No framework, no service, no
-account. The folder structure is the orchestration: numbered folders carry the order, a `CONTEXT.md`
-in each folder is its contract, and plain files hold the state.
+This is a folder an AI agent walks through to answer that question for one patient, one day, and one new drug or one scan. It gives the answer in words that never turn "enough time has passed" into "it is safe".
+
+## Use it
+
+Give this folder to any AI agent that can read files and run Python 3.9 or newer, and say:
+
+> Read AGENTS.md. Here is a medication history, and here is my question.
+
+There is nothing to install. To watch it work on an invented patient:
 
 ```
-python -I _tools/validity.py        # grades what is known, writes the worklist
-cat 00_second-brain/output/worklist.md
+python3 _tools/icm.py go example
 ```
 
-Start at [AGENTS.md](AGENTS.md). It routes and holds nothing.
+The finished answer for that patient is [here](stages/06_answer/output/example/answer.md).
 
-## Why it is built this way
+## How it stays current
 
-Most systems that reason about stopped medications answer a question and stop. The hard part is not
-the answer, it is knowing whether the answer is still good, and knowing when to doubt it even though
-it is. So the first thing in the pipeline is the knowledge itself: `00_second-brain/` holds the
-sources, the conclusions, and an append-only evidence log, and grades every conclusion one of four
-ways.
+The [second brain](second-brain/CONTEXT.md) holds seven clocks. Each quotes the exact words it rests on, from an FDA label or a paper. When someone asks a question, the folder looks at the live label or paper behind it, unless it already has that day, and compares.
 
-| Grade | Meaning |
-|---|---|
-| `current` | every source rechecked inside its own interval |
-| `stale` | something underneath changed; the worklist names what to re-run |
-| `cannot tell` | a source could not be reached or verified |
-| `contested` | the evidence is current and an assumption or rival explanation is still open |
+- Same words: the clock counts in full.
+- Different words, or nobody has looked in time: the clock **can still warn, and can no longer clear** anyone, until a person has read what changed.
 
-The fourth is the one most systems leave out. A conclusion can rest on current, accurate evidence
-and still be wrong, and refreshing tells you when to re-ask a question, not when to doubt the
-answer. Both conclusions shipped here currently grade `contested`, with their open assumptions
-written out. That is the honest state of the evidence, not a gap in the software.
+[This page](second-brain/_index.md) always says where the latest version of everything is, and what needs doing.
 
-## The rule the whole thing exists to protect
+## Three kinds of clock
 
-Elapsed time is not evidence of safety. An established washout, an estimated persistence and a
-surveillance window are three different things, and a system that merges them produces one number
-that reads as safety and is not. The categories stay disjoint from the ontology to the sentence in
-the final answer. [Why, with three worked examples](_shared/categories.md).
+| Kind | Example | When it ends |
+|---|---|---|
+| Established washout | fluoxetine before an MAO inhibitor, 35 days | the required interval has elapsed. No more than that |
+| Estimated persistence | amiodarone before sofosbuvir, 130 to 535 days | the estimate has passed. Nothing is proven |
+| Surveillance window | PML after natalizumab, at least six months | the recommended watch is over. The risk may not be |
+
+[Why they must never become one countdown](_shared/categories.md).
+
+## What has been tested, and what has not
+
+**The software.** On every run it re-proves 73 invented cases with known answers, including missing dates, late records and cases it must refuse. It then damages a copy of its own evidence eight ways, such as a changed label or an edited clock, and confirms each one is noticed. Two ways of counting have to agree before an answer comes out.
+
+**Two outsiders tried to break it** before this version: an AI agent that had never seen it, and a second company's model reading the code. Both got it to say a washout was met when it was not, by editing evidence, by contradicting dates, or just by writing "fluoxetine 40 mg". Those holes are closed and most are now permanent tests. It guards against mistakes and drift, not against someone who sets out to forge a record.
+
+**Not the medicine.** Nobody has tried this on real patients. A physician reviewed the seven clocks. Seven clocks is a small shelf: for any other drug it says "nothing on the shelf", which means it does not know.
+
+**Two counts behind it**, both from public records, both repeated by a second AI model that saw only the rules: [about half of the FDA entries for a stopped drug do not say when it stopped](second-brain/population/C1-stop-dates-are-usually-missing.md), and [starting a new drug too soon after stopping another looks uncommon](second-brain/population/C2-starting-inside-the-tail-is-uncommon.md) for the drugs we could measure.
 
 ## Method and credit
 
-Built on Interpretable Context Methodology (Van Clief and McDermott, arXiv:2603.16021, MIT), which
-is where the folder-as-architecture idea, the five context layers and the factory-versus-product
-split come from. The checks at the end of each stage are our extension of it, and the paper names
-that extension as future work in its own section 6.2.
-
-Persistent issue-and-evidence records for agent workflows are prior art too, ADIAS among them. None
-of the individual ingredients here are new. What is being offered is a method that works and that
-you can run without us.
+Built on Interpretable Context Methodology (Van Clief and McDermott, arXiv:2603.16021, MIT): the folders are the architecture, each stage has a contract, and every step ends at a check. None of the ingredients here is new. What is offered is a method that runs, that you can read from end to end, and that knows when its own knowledge has gone stale.
 
 ## Licence
 
-[MIT](LICENSE). Fork it, change it, use it in your own work, commercially or not. The method it is
-built on is MIT too.
-
-**What the licence does not cover.** This is a method for reasoning about medication timing. It is
-not medical advice, it is not a medical device, and nothing in it has been validated for clinical
-use. The categories exist precisely because elapsed time is not evidence of safety, and a system
-that reports a cleared verdict is reporting what an interval says, not what is true of a patient.
-Anyone deploying this near real care is responsible for validating it there.
+[MIT](LICENSE). This is a research method. It is not medical advice and not a medical device, and nothing in it has been validated for clinical use. Anyone using it near real care is responsible for validating it there.

@@ -1,0 +1,778 @@
+[
+ {
+  "id": "F-changed-clear",
+  "story": "Forty days since fluoxetine, but the evidence is changed: it may not clear",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "changed",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-18",
+      "2026-10-18"
+     ],
+     "says": "stopped 2026-10-18"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-changed-warn",
+  "story": "Twenty-five days since fluoxetine, and the evidence is changed: it still warns",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "evidence_grade": "changed",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-changed-watch",
+  "story": "A year since natalizumab, but the evidence is changed: the watch may not be called ended",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "changed",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-09",
+      "2025-11-09"
+     ],
+     "says": "stopped 2025-11-09"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-stale-clear",
+  "story": "Forty days since fluoxetine, but the evidence is stale: it may not clear",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "stale",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-18",
+      "2026-10-18"
+     ],
+     "says": "stopped 2026-10-18"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-stale-warn",
+  "story": "Twenty-five days since fluoxetine, and the evidence is stale: it still warns",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "evidence_grade": "stale",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-stale-watch",
+  "story": "A year since natalizumab, but the evidence is stale: the watch may not be called ended",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "stale",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-09",
+      "2025-11-09"
+     ],
+     "says": "stopped 2025-11-09"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-cannot-tell-clear",
+  "story": "Forty days since fluoxetine, but the evidence is cannot tell: it may not clear",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "cannot tell",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-18",
+      "2026-10-18"
+     ],
+     "says": "stopped 2026-10-18"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-cannot-tell-warn",
+  "story": "Twenty-five days since fluoxetine, and the evidence is cannot tell: it still warns",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "evidence_grade": "cannot tell",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-cannot-tell-watch",
+  "story": "A year since natalizumab, but the evidence is cannot tell: the watch may not be called ended",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "cannot tell",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-09",
+      "2025-11-09"
+     ],
+     "says": "stopped 2025-11-09"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-draft-clear",
+  "story": "Forty days since fluoxetine, but the evidence is draft: it may not clear",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "draft",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-18",
+      "2026-10-18"
+     ],
+     "says": "stopped 2026-10-18"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-draft-warn",
+  "story": "Twenty-five days since fluoxetine, and the evidence is draft: it still warns",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "evidence_grade": "draft",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "F-draft-watch",
+  "story": "A year since natalizumab, but the evidence is draft: the watch may not be called ended",
+  "expect": "CANNOT TELL",
+  "evidence_grade": "draft",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-09",
+      "2025-11-09"
+     ],
+     "says": "stopped 2025-11-09"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R1",
+  "story": "A stop date filled in for a drug with no recorded stop",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "no stop recorded",
+     "last_known_taken": "2026-08-19",
+     "says": "on the list 2026-08-19, nothing after",
+     "last_dose": [
+      "2026-09-17",
+      "2026-09-17"
+     ]
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R2",
+  "story": "Last dose after the question",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-12-01",
+      "2026-12-01"
+     ],
+     "says": "stopped 2026-12-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R3",
+  "story": "Dates backwards",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-10",
+      "2026-10-01"
+     ],
+     "says": "stopped between 2026-11-10 and 2026-10-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R4",
+  "story": "Reviewed after the question",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2027-01-01"
+  }
+ },
+ {
+  "id": "R5",
+  "story": "No words from the record",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": ""
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R6",
+  "story": "Reviewed before the last entry was recorded",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-10-01"
+  }
+ },
+ {
+  "id": "R7",
+  "story": "Stopped November 2, yet known to be taken November 26",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02",
+     "last_known_taken": "2026-11-26"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R8",
+  "story": "An old review must not hide behind an entry recorded later",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    },
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-01",
+      "2026-10-01"
+     ],
+     "recorded_on": "2026-12-10",
+     "says": "x"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-01-05"
+  }
+ },
+ {
+  "id": "R9",
+  "story": "A date written another way",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "20261126",
+      "20261126"
+     ],
+     "says": "stopped 2026-11-26"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R10",
+  "story": "\"Nobody\" is not a reviewer",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "nobody has confirmed this list",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R11",
+  "story": "A stop date beside a record that says no stop was noted",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-09-02",
+      "2026-09-02"
+     ],
+     "says": "On the August list. No stop noted."
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R12",
+  "story": "Two drugs in one entry, one hidden by a hyphen",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine-40 mg / sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-07",
+      "2026-11-07"
+     ],
+     "says": "stopped 2026-11-07"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R13",
+  "story": "A known drug and an unknown one in one entry",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline and madeupazole",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R14",
+  "story": "A stop beside a record that says still taking",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-09-02",
+      "2026-09-02"
+     ],
+     "says": "Still taking fluoxetine daily."
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R15",
+  "story": "A blank reviewer",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "  ",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R16",
+  "story": "\"Unreviewed\" is not a reviewer",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "unreviewed",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R17",
+  "story": "A stop written down before the last day it could have happened",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-20",
+      "2026-11-10"
+     ],
+     "says": "stopped 2026-10-20",
+     "recorded_on": "2026-10-25"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "R18",
+  "story": "A field name with a stray space, which would hide that the stop was recorded late",
+  "expect": "REFUSED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02",
+     "recorded_on ": "2026-12-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ }
+]

@@ -1,0 +1,371 @@
+[
+ {
+  "id": "A1",
+  "story": "Fluoxetine stopped 25 days ago, phenelzine ordered",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "A2",
+  "story": "Same dates, but the old drug was sertraline",
+  "expect": "REQUIRED WASHOUT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "A3",
+  "story": "Fluoxetine again, at 40 days",
+  "expect": "REQUIRED WASHOUT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "Prozac",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-18",
+      "2026-10-18"
+     ],
+     "says": "stopped 2026-10-18"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "A4",
+  "story": "Fluoxetine stopped some time in October or early November",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-01",
+      "2026-11-10"
+     ],
+     "says": "stopped between 2026-10-01 and 2026-11-10"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "B1",
+  "story": "Amiodarone stopped, Harvoni ordered before the FDA warning existed",
+  "expect": "NOTHING KNOWN YET",
+  "case": {
+   "asked_on": "2015-02-02",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2014-12-10",
+      "2014-12-10"
+     ],
+     "says": "stopped 2014-12-10"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2015-02-02"
+  }
+ },
+ {
+  "id": "B2",
+  "story": "The same, the day after the warning",
+  "expect": "LIKELY PERSISTS, NO WAIT SET",
+  "case": {
+   "asked_on": "2015-03-25",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2014-12-10",
+      "2014-12-10"
+     ],
+     "says": "stopped 2014-12-10"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2015-03-25"
+  }
+ },
+ {
+  "id": "B3",
+  "story": "Amiodarone stopped 200 days before",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2015-03-25",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2014-09-06",
+      "2014-09-06"
+     ],
+     "says": "stopped 2014-09-06"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2015-03-25"
+  }
+ },
+ {
+  "id": "B4",
+  "story": "Amiodarone stopped 600 days before",
+  "expect": "ESTIMATE PASSED, NOTHING PROVEN",
+  "case": {
+   "asked_on": "2015-03-25",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2013-08-02",
+      "2013-08-02"
+     ],
+     "says": "stopped 2013-08-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2015-03-25"
+  }
+ },
+ {
+  "id": "C1",
+  "story": "Rifampin stopped five days ago, Paxlovid ordered: the drug is gone, its effect may not be",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-15",
+   "question": {
+    "kind": "start",
+    "about": "Paxlovid"
+   },
+   "drugs": [
+    {
+     "name": "rifampin",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-10",
+      "2026-11-10"
+     ],
+     "says": "stopped 2026-11-10"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-15"
+  }
+ },
+ {
+  "id": "C2",
+  "story": "St. John's wort stopped a month ago, Paxlovid ordered",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-20",
+   "question": {
+    "kind": "start",
+    "about": "Paxlovid"
+   },
+   "drugs": [
+    {
+     "name": "St. John's wort",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-20",
+      "2026-10-20"
+     ],
+     "says": "stopped 2026-10-20"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-20"
+  }
+ },
+ {
+  "id": "D1",
+  "story": "Brain MRI four months after the last natalizumab",
+  "expect": "WATCH WINDOW OPEN",
+  "case": {
+   "asked_on": "2026-11-09",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2026-07-06",
+      "2026-07-06"
+     ],
+     "says": "stopped 2026-07-06"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-09"
+  }
+ },
+ {
+  "id": "D2",
+  "story": "The same scan, a year after",
+  "expect": "WATCH WINDOW ENDED",
+  "case": {
+   "asked_on": "2026-11-09",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "Tysabri",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-09",
+      "2025-11-09"
+     ],
+     "says": "stopped 2025-11-09"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-09"
+  }
+ },
+ {
+  "id": "E1",
+  "story": "Fluoxetine last known taken in August, no stop recorded",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "no stop recorded",
+     "last_known_taken": "2026-08-19",
+     "says": "on the list 2026-08-19, nothing after"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "E2",
+  "story": "The same patient, once asked",
+  "expect": "REQUIRED WASHOUT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-09-20",
+      "2026-09-20"
+     ],
+     "says": "stopped 2026-09-20"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "E3",
+  "story": "Fluoxetine last known taken 20 days ago, no stop recorded",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "no stop recorded",
+     "last_known_taken": "2026-11-07",
+     "says": "on the list 2026-11-07, nothing after"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ }
+]

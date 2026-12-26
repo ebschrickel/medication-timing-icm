@@ -1,0 +1,7 @@
+# Runs can hold a patient's history. They stay on your machine.
+stages/*/output/*
+!stages/*/output/.gitkeep
+!stages/*/output/example/
+stages/05_evaluation/cases/own/
+second-brain/population/data/
+__pycache__/

@@ -1,0 +1,9 @@
+fills 3031025 people 107529
+                                      pair  starts  active  inside  sure  could  inside/1000[CI]  ceiling/1000        active/1000[CI]  inside_US_yr  active_US_yr
+0              P1 fluoxetine > CYP2D6 drug     870    24.6     1.2     0      6    [1.0, 0, 2.2]           5.9     [24.6, 13.3, 35.9]           919         21603
+1    P2 CYP3A4/P-gp inhibitor > colchicine     294    16.9     0.6     0     11  [1.7, 0.2, 3.3]          35.1     [55.9, 25.1, 86.8]           529         17047
+2                   S1 opioid > naltrexone      56     5.6     0.1     0      1    [0.9, 0, 2.6]           8.6    [94.8, 18.8, 170.8]            57          6393
+3  S2 ACE inhibitor > sacubitril-valsartan      89    18.3     0.1     0      7    [1.1, 0, 2.2]         108.9  [219.5, 116.3, 322.8]            85         17789
+4         S3 amiodarone > interacting drug    8541   100.0     5.6     0     27  [0.8, 0.3, 1.2]           3.7      [12.0, 9.0, 15.0]          6468        100169
+5               S4 terbinafine > tricyclic     807     0.8     0.4     0      3    [0.8, 0, 1.8]           6.5          [2.0, 0, 5.8]           637          1572
+6                               P1+P2 MAIN    1164    41.5     1.8     0     17  [1.2, 0.3, 2.2]          13.4     [32.7, 21.1, 44.2]          1449         38651

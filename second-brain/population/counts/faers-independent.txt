@@ -1,0 +1,11 @@
+FAERS withdrawn drug entries
+Random seed: 731942
+Days sampled: 40
+Days with reports: 40
+Reports counted: 3,561
+Withdrawn drug entries counted: 6,942
+Whole-day bootstrap replicates: 20,000
+
+Any end date: 3,096 / 6,942 = 44.60% (95% CI 41.60% to 47.82%)
+Exact end day: 2,315 / 6,942 = 33.35% (95% CI 29.81% to 36.54%)
+No end date: 3,846 / 6,942 = 55.40% (95% CI 52.18% to 58.40%)

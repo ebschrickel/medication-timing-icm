@@ -1,0 +1,14 @@
+{
+ "source": "cordarone-2010",
+ "looked_at": "2026-12-25T00:00:00Z",
+ "version": "supplement 042, 2010",
+ "effective": null,
+ "posted": null,
+ "how": "read by hand in the PDF at Drugs@FDA; only the sentence used is kept here",
+ "sections": {
+  "clinical_pharmacology": {
+   "sha256": "8eef71f78a356a4d5a6ef24e7223fd74d73c850507ce6ac901373aea7ab69a67",
+   "text": "would therefore be reached between 130 and 535 days, with an average of 265 days"
+  }
+ }
+}

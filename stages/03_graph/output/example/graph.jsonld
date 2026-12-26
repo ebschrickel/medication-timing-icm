@@ -1,0 +1,195 @@
+{
+ "@context": {
+  "@vocab": "https://github.com/ebschrickel/medication-timing-icm#",
+  "id": "@id",
+  "type": "@type",
+  "obo": "http://purl.obolibrary.org/obo/",
+  "prov": "http://www.w3.org/ns/prov#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#",
+  "wasDerivedFrom": {
+   "@id": "prov:wasDerivedFrom",
+   "@type": "@id"
+  },
+  "drug": {
+   "@type": "@id"
+  },
+  "about": {
+   "@type": "@id"
+  },
+  "ofExposure": {
+   "@type": "@id"
+  },
+  "forQuestion": {
+   "@type": "@id"
+  },
+  "governedBy": {
+   "@type": "@id"
+  },
+  "evidence": {
+   "@type": "@id"
+  },
+  "askedOn": {
+   "@type": "xsd:date"
+  },
+  "lastDoseNotBefore": {
+   "@type": "xsd:date"
+  },
+  "lastDoseNotAfter": {
+   "@type": "xsd:date"
+  },
+  "learnedOn": {
+   "@type": "xsd:date"
+  },
+  "trueFrom": {
+   "@type": "xsd:date"
+  }
+ },
+ "@graph": [
+  {
+   "id": "run:question",
+   "type": "Question",
+   "kind": "start",
+   "about": "thing:phenelzine",
+   "askedOn": "2026-11-27",
+   "reviewedBy": null,
+   "reviewedOn": null
+  },
+  {
+   "id": "run:exposure-1",
+   "type": "Exposure",
+   "drug": "thing:sertraline",
+   "lastDoseNotBefore": "2026-11-02",
+   "lastDoseNotAfter": "2026-11-02",
+   "learnedOn": "2026-11-02",
+   "recordSays": "Sertraline stopped 11/2/26."
+  },
+  {
+   "id": "run:assessment-1",
+   "type": "Assessment",
+   "ofExposure": "run:exposure-1",
+   "forQuestion": "run:question",
+   "governedBy": [
+    "clock:sertraline-maoi"
+   ],
+   "minDaysSinceLastDose": 25,
+   "maxDaysSinceLastDose": 25
+  },
+  {
+   "id": "run:exposure-2",
+   "type": "ExposureWithNoRecordedStop",
+   "drug": "thing:fluoxetine",
+   "lastDoseNotBefore": "2026-08-19",
+   "lastDoseNotAfter": "2026-11-27",
+   "learnedOn": "2026-08-19",
+   "recordSays": "Prozac 20 mg on the August 19 medication list. Not on later lists. No stop noted."
+  },
+  {
+   "id": "run:assessment-2",
+   "type": "Assessment",
+   "ofExposure": "run:exposure-2",
+   "forQuestion": "run:question",
+   "governedBy": [
+    "clock:fluoxetine-maoi"
+   ],
+   "minDaysSinceLastDose": 0,
+   "maxDaysSinceLastDose": 100
+  },
+  {
+   "id": "run:exposure-3",
+   "type": "Exposure",
+   "drug": "thing:azithromycin",
+   "lastDoseNotBefore": "2026-10-05",
+   "lastDoseNotAfter": "2026-10-05",
+   "learnedOn": "2026-10-05",
+   "recordSays": "Finished azithromycin October 5."
+  },
+  {
+   "id": "run:assessment-3",
+   "type": "Assessment",
+   "ofExposure": "run:exposure-3",
+   "forQuestion": "run:question",
+   "governedBy": [],
+   "minDaysSinceLastDose": 53,
+   "maxDaysSinceLastDose": 53
+  },
+  {
+   "id": "clock:sertraline-maoi",
+   "type": [
+    "FadeClock",
+    "EstablishedWashout"
+   ],
+   "drug": "thing:sertraline",
+   "about": "thing:maoi",
+   "runsAtLeastDays": 14,
+   "runsAtMostDays": 14,
+   "learnedOn": "2025-07-24",
+   "grade": "current",
+   "wasDerivedFrom": [
+    "evidence:zoloft-label/7_45baa9ae.json"
+   ]
+  },
+  {
+   "id": "clock:fluoxetine-maoi",
+   "type": [
+    "FadeClock",
+    "EstablishedWashout"
+   ],
+   "drug": "thing:fluoxetine",
+   "about": "thing:maoi",
+   "runsAtLeastDays": 35,
+   "runsAtMostDays": 35,
+   "learnedOn": "2026-01-14",
+   "grade": "current",
+   "wasDerivedFrom": [
+    "evidence:prozac-label/59_11b09fba.json"
+   ]
+  },
+  {
+   "id": "evidence:zoloft-label/7_45baa9ae.json",
+   "type": "prov:Entity",
+   "source": "zoloft-label",
+   "version": "7",
+   "learnedOn": "2026-12-26",
+   "trueFrom": "2023-08-08",
+   "sha256": "4f19877486f8fd157dab1f1602cc2aca94ebb6a6c8967b39db23a0f921ad0a06"
+  },
+  {
+   "id": "evidence:prozac-label/59_11b09fba.json",
+   "type": "prov:Entity",
+   "source": "prozac-label",
+   "version": "59",
+   "learnedOn": "2026-12-26",
+   "trueFrom": "2026-01-08",
+   "sha256": "e7bdb36dbfc441ddb4d95708d38818bd6358fe4abeb2d40b750e71da2a56297b"
+  },
+  {
+   "id": "thing:azithromycin",
+   "type": "Thing"
+  },
+  {
+   "id": "thing:fluoxetine",
+   "type": "Thing",
+   "sameAs": {
+    "id": "obo:CHEBI_5118"
+   }
+  },
+  {
+   "id": "thing:maoi",
+   "type": "Thing"
+  },
+  {
+   "id": "thing:phenelzine",
+   "type": "Thing",
+   "sameAs": {
+    "id": "obo:CHEBI_8060"
+   }
+  },
+  {
+   "id": "thing:sertraline",
+   "type": "Thing",
+   "sameAs": {
+    "id": "obo:CHEBI_9123"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+days 40 reports 3914 withdrawn drug entries 7602
+any stop date: 3569 = 46.9% (95% 43.4% to 50.9%)
+exact stop date: 2719 = 35.8% (95% 32.1% to 40.0%)
+exact start date: 3284 = 43.2% (95% 39.9% to 46.7%)

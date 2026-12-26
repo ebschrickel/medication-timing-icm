@@ -1,0 +1,17 @@
+{
+ "source": "bettonte-2023",
+ "looked_at": "2026-12-26T06:24:44Z",
+ "version": "37278880",
+ "effective": null,
+ "posted": null,
+ "sections": {
+  "abstract": {
+   "sha256": "15d19643209d0203216f8991410889b14416b8348fe1ad1ccd08964e660bf3eb",
+   "text": "The time for reaching maximal induction and subsequent disappearance of CYP3A4 induction was 14 days for rifampicin and efavirenz but 7 days for rifabutin. [The whole abstract is on PubMed. Its fingerprint on this look: 849f615c0bcd01b3]"
+  },
+  "status": {
+   "sha256": "1ba49e4304911f9435169adf41cf2a780718994f0937dd5da3a830a08cb2c65f",
+   "text": "no retraction, correction or concern on record"
+  }
+ }
+}

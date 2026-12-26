@@ -1,0 +1,68 @@
+{
+ "asked_on": "2026-11-27",
+ "question": {
+  "kind": "start",
+  "about": "phenelzine"
+ },
+ "verdict": "CANNOT TELL",
+ "reviewed_by": null,
+ "drugs": [
+  {
+   "n": 1,
+   "name": "sertraline",
+   "status": "stopped",
+   "days_since_last_dose": [
+    25,
+    25
+   ],
+   "clocks": [
+    {
+     "id": "sertraline-maoi",
+     "category": "established washout",
+     "zone": "over",
+     "verdict": "REQUIRED WASHOUT MET",
+     "says": "The required washout is met: 14 days have elapsed. That is all it says; it is not a finding that starting is safe.",
+     "grade": "current",
+     "grade_why": "zoloft-label: confirmed 2026-12-26 against version 7",
+     "advice": null
+    }
+   ],
+   "verdict": "REQUIRED WASHOUT MET"
+  },
+  {
+   "n": 2,
+   "name": "Prozac",
+   "status": "no stop recorded",
+   "days_since_last_dose": [
+    0,
+    100
+   ],
+   "clocks": [
+    {
+     "id": "fluoxetine-maoi",
+     "category": "established washout",
+     "zone": "may still run",
+     "verdict": "CANNOT TELL",
+     "says": "No stop is recorded since 2026-08-19. Ask whether it was stopped and the date of the last dose; 2026-10-23 or earlier would meet the required washout.",
+     "grade": "current",
+     "grade_why": "prozac-label: confirmed 2026-12-26 against version 59",
+     "advice": null
+    }
+   ],
+   "verdict": "CANNOT TELL"
+  },
+  {
+   "n": 3,
+   "name": "azithromycin",
+   "status": "stopped",
+   "days_since_last_dose": [
+    53,
+    53
+   ],
+   "clocks": [],
+   "verdict": "NOTHING ON THE SHELF",
+   "says": "The shelf has no clock for azithromycin and this question. That is a gap in the shelf, not a finding about the drug."
+  }
+ ],
+ "not_yet_on_record": []
+}

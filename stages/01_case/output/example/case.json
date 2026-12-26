@@ -1,0 +1,35 @@
+{
+ "asked_on": "2026-11-27",
+ "question": {
+  "kind": "start",
+  "about": "phenelzine"
+ },
+ "drugs": [
+  {
+   "name": "sertraline",
+   "status": "stopped",
+   "last_dose": [
+    "2026-11-02",
+    "2026-11-02"
+   ],
+   "says": "Sertraline stopped 11/2/26."
+  },
+  {
+   "name": "Prozac",
+   "status": "no stop recorded",
+   "last_known_taken": "2026-08-19",
+   "says": "Prozac 20 mg on the August 19 medication list. Not on later lists. No stop noted."
+  },
+  {
+   "name": "azithromycin",
+   "status": "stopped",
+   "last_dose": [
+    "2026-10-05",
+    "2026-10-05"
+   ],
+   "says": "Finished azithromycin October 5."
+  }
+ ],
+ "reviewed_by": null,
+ "reviewed_on": null
+}

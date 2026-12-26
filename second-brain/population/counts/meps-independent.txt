@@ -1,0 +1,22 @@
+MEPS prescribed medicines, 2013-2023
+Random seed: 846213
+Day-placement draws per start: 200
+Survey strata: 282
+Survey clusters: 786
+Starts with zero or missing weight: 23
+Candidates excluded for missing observation dates: 0
+
+P1
+  New starts: 972
+  Inside window per 1,000: 1.454 (95% CI 0.000 to 2.946)
+  Still taking per 1,000: 20.414
+
+P2
+  New starts: 312
+  Inside window per 1,000: 2.971 (95% CI 0.578 to 5.365)
+  Still taking per 1,000: 42.775
+
+Pooled
+  New starts: 1,284
+  Inside window per 1,000: 1.829 (95% CI 0.559 to 3.099)
+  Still taking per 1,000: 25.934

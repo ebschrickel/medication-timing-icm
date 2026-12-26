@@ -1,0 +1,31 @@
+{
+ "asked_on": "YYYY-MM-DD",
+ "question": {
+  "kind": "start",
+  "about": "the drug someone wants to start, or for kind watch, the condition to look for"
+ },
+ "drugs": [
+  {
+   "name": "",
+   "status": "stopped",
+   "last_dose": [
+    "YYYY-MM-DD",
+    "YYYY-MM-DD"
+   ],
+   "says": "the record's own words"
+  },
+  {
+   "name": "",
+   "status": "no stop recorded",
+   "last_known_taken": "YYYY-MM-DD",
+   "says": "the record's own words"
+  },
+  {
+   "name": "",
+   "status": "taking now",
+   "says": "the record's own words"
+  }
+ ],
+ "reviewed_by": null,
+ "reviewed_on": null
+}

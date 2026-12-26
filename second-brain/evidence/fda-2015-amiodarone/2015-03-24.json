@@ -1,0 +1,14 @@
+{
+ "source": "fda-2015-amiodarone",
+ "looked_at": "2026-12-25T00:00:00Z",
+ "version": "2015-03-24",
+ "effective": "20150324",
+ "posted": "Mar 24, 2015",
+ "how": "read by hand in the Internet Archive; only the sentence used is kept here",
+ "sections": {
+  "warning": {
+   "sha256": "d81dc027620b2aff31461ba68f298801994d64ce23014c22e9e4cd4dc94f791f",
+   "text": "Due to the long half-life of amiodarone, patients discontinuing amiodarone just prior to starting"
+  }
+ }
+}

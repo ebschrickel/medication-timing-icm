@@ -1,0 +1,777 @@
+[
+ {
+  "id": "M1",
+  "story": "One met, one not met",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    },
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "M2",
+  "story": "One known, one with nothing known yet",
+  "expect": "NOTHING KNOWN YET",
+  "case": {
+   "asked_on": "2025-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-02",
+      "2025-11-02"
+     ],
+     "says": "stopped 2025-11-02"
+    },
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2025-11-02",
+      "2025-11-02"
+     ],
+     "says": "stopped 2025-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2025-11-27"
+  }
+ },
+ {
+  "id": "M3",
+  "story": "A stop written down only later must not hide a drug known to be taken",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    },
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02",
+     "last_known_taken": "2026-10-20",
+     "recorded_on": "2026-12-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "M4",
+  "story": "The same patient, once that stop is on record",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-12-02",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    },
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02",
+     "last_known_taken": "2026-10-20",
+     "recorded_on": "2026-12-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-12-02"
+  }
+ },
+ {
+  "id": "M5",
+  "story": "A drug the shelf has never heard of must not pass in silence",
+  "expect": "NOTHING ON THE SHELF",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    },
+    {
+     "name": "madeupazole",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-01",
+      "2026-11-01"
+     ],
+     "says": "stopped 2026-11-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "M6",
+  "story": "Every washout elapsed, but nobody reviewed the list",
+  "expect": "REVIEW INCOMPLETE",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "M7",
+  "story": "Still taking the first drug",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "taking now",
+     "says": "taking daily"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "M8",
+  "story": "A known drug, but a question the shelf has nothing on",
+  "expect": "NOTHING ON THE SHELF",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "warfarin"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-01",
+      "2026-10-01"
+     ],
+     "says": "stopped 2026-10-01"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "M9",
+  "story": "A real MAO inhibitor under its brand name",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Nardil"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X1",
+  "story": "Fluoxetine at exactly 34 days",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-24",
+      "2026-10-24"
+     ],
+     "says": "stopped 2026-10-24"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X2",
+  "story": "Fluoxetine at exactly 35 days",
+  "expect": "REQUIRED WASHOUT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-10-23",
+      "2026-10-23"
+     ],
+     "says": "stopped 2026-10-23"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X3",
+  "story": "Sertraline at exactly 13 days",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-14",
+      "2026-11-14"
+     ],
+     "says": "stopped 2026-11-14"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X4",
+  "story": "Sertraline at exactly 14 days",
+  "expect": "REQUIRED WASHOUT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-13",
+      "2026-11-13"
+     ],
+     "says": "stopped 2026-11-13"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X5",
+  "story": "Amiodarone at exactly 129 days",
+  "expect": "LIKELY PERSISTS, NO WAIT SET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2026-07-21",
+      "2026-07-21"
+     ],
+     "says": "stopped 2026-07-21"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X6",
+  "story": "Amiodarone at exactly 130 days",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2026-07-20",
+      "2026-07-20"
+     ],
+     "says": "stopped 2026-07-20"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X7",
+  "story": "Amiodarone at exactly 534 days",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2025-06-11",
+      "2025-06-11"
+     ],
+     "says": "stopped 2025-06-11"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X8",
+  "story": "Amiodarone at exactly 535 days",
+  "expect": "ESTIMATE PASSED, NOTHING PROVEN",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2025-06-10",
+      "2025-06-10"
+     ],
+     "says": "stopped 2025-06-10"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X9",
+  "story": "Natalizumab at exactly 183 days",
+  "expect": "WATCH WINDOW OPEN",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2026-05-28",
+      "2026-05-28"
+     ],
+     "says": "stopped 2026-05-28"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "X10",
+  "story": "Natalizumab at exactly 184 days",
+  "expect": "WATCH WINDOW ENDED",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2026-05-27",
+      "2026-05-27"
+     ],
+     "says": "stopped 2026-05-27"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N1",
+  "story": "A dose after the name",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine 40 mg",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N2",
+  "story": "Generic and brand together",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine (Nardil)"
+   },
+   "drugs": [
+    {
+     "name": "Prozac (fluoxetine)",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N3",
+  "story": "The class and not the drug",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "an MAOI"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N4",
+  "story": "A curly apostrophe",
+  "expect": "CANNOT TELL",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Paxlovid"
+   },
+   "drugs": [
+    {
+     "name": "St. John\u2019s wort",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N5",
+  "story": "The condition inside a sentence",
+  "expect": "WATCH WINDOW OPEN",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "PML on a brain MRI"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N6",
+  "story": "A drug added to the list after the question: the review could not have seen it",
+  "expect": "REVIEW INCOMPLETE",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "sertraline",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    },
+    {
+     "name": "fluoxetine",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-20",
+      "2026-11-20"
+     ],
+     "says": "stopped 2026-11-20",
+     "recorded_on": "2026-11-29"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N7",
+  "story": "An estimate has passed, but a later stop was recorded after the question",
+  "expect": "REVIEW INCOMPLETE",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "Harvoni"
+   },
+   "drugs": [
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2024-11-02",
+      "2024-11-02"
+     ],
+     "says": "stopped 2024-11-02"
+    },
+    {
+     "name": "amiodarone",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-26",
+      "2026-11-26"
+     ],
+     "says": "stopped 2026-11-26",
+     "recorded_on": "2026-11-29"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N8",
+  "story": "The same for a watch window",
+  "expect": "REVIEW INCOMPLETE",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "watch",
+    "about": "pml"
+   },
+   "drugs": [
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2025-01-02",
+      "2025-01-02"
+     ],
+     "says": "stopped 2025-01-02"
+    },
+    {
+     "name": "natalizumab",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-26",
+      "2026-11-26"
+     ],
+     "says": "stopped 2026-11-26",
+     "recorded_on": "2026-11-29"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ {
+  "id": "N9",
+  "story": "A hyphen before the dose",
+  "expect": "REQUIRED WASHOUT NOT MET",
+  "case": {
+   "asked_on": "2026-11-27",
+   "question": {
+    "kind": "start",
+    "about": "phenelzine"
+   },
+   "drugs": [
+    {
+     "name": "fluoxetine-40 mg",
+     "status": "stopped",
+     "last_dose": [
+      "2026-11-02",
+      "2026-11-02"
+     ],
+     "says": "stopped 2026-11-02"
+    }
+   ],
+   "reviewed_by": "an invented reviewer",
+   "reviewed_on": "2026-11-27"
+  }
+ }
+]

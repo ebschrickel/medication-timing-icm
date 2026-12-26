@@ -1,42 +1,32 @@
-# Medication timing: what still matters, and what does not
+# Medication timing: does a stopped drug still matter?
 
-Given a patient's medication history and a question about today, this workspace says which stopped
-drugs can still matter, which cannot, and which it cannot tell about. One agent runs it. Nothing in
-it needs the organization that wrote it.
+You are one agent. Someone gives you a medication history and a question about a day. You leave an answer that says, for each stopped drug, whether it can still matter, in words that never turn elapsed time into safety. You need nothing outside this folder except Python 3.9 or newer and, for the freshest evidence, the internet.
 
 ## Where things live
 
 | Folder | What it holds |
 |---|---|
-| `00_second-brain/` | what is known, where it came from, and whether it is still good |
-| `stages/` | the pipeline, in execution order |
-| `_shared/` | factory: rules that never change per run |
-| `_templates/` | blank starters; a new conclusion or source is a copy, not a blank page |
-| `_tools/` | `validity.py`: grades what is known and writes the worklist |
+| [second-brain/](second-brain/CONTEXT.md) | everything known, with its source, and whether it is still true today |
+| `stages/` | the six steps, in order. Open one `CONTEXT.md` at a time |
+| `_shared/` | rules that never change per run |
+| `_templates/` | blank starters: new work is a copy |
+| `_tools/` | the scripts. No need to read them; `python3 _tools/icm.py --help` says what each does |
 
 ## Route by what just happened
 
 | If | Go to | Then stop at |
 |---|---|---|
-| starting any run, always | run `python -I _tools/validity.py` | read `00_second-brain/output/worklist.md` |
-| the worklist is empty | answer from [the conclusions](00_second-brain/conclusions/) | the answer |
-| the worklist names stages | the lowest-numbered one it names | that stage's check |
-| a stage passed its check | the next stage the worklist names | that stage's check |
-| a source changed or a new one arrived | [the sources shelf](00_second-brain/sources/) | `validity.py` again |
-| asked for status | scan `stages/*/output/` and every `check.md` | report what exists |
+| someone asks about a patient | [CONTEXT.md](CONTEXT.md), then [01_case](stages/01_case/CONTEXT.md) | that stage's check |
+| a stage passed its check | the next numbered stage | that stage's check |
+| a stage failed its check | the same stage; fix the work, never the check | the same check |
+| you need the latest on a drug | [second-brain/_index.md](second-brain/_index.md) | the one file it names |
+| a source changed, or a drug is missing | [second-brain/CONTEXT.md](second-brain/CONTEXT.md) | `python3 _tools/brain.py` |
+| asked where things stand | `python3 _tools/icm.py status` | what it prints |
 
 ## The rules that do not bend
 
-1. **Nothing moves on until the last check passes.** A check writes `check.md`, first line `pass`
-   or `fail: <why>`.
-2. **A clock running out is not proof of safety.** Never collapse an established washout, an
-   estimated persistence and a surveillance window into one countdown.
-   [Why](_shared/categories.md).
-3. **Say "cannot tell" when you cannot tell.** An unreachable source is not an agreeing source.
-4. **Nothing is overwritten.** Evidence is appended with two dates.
-   [How](_shared/recording-rules.md).
-
-**Why `00_` is numbered but is not a stage.** It is the shelf the whole pipeline reads and writes,
-so by the method it belongs at the root. It carries a number because it is also the first thing you
-run, every time, and its output decides what else runs. Both facts are true and the number is the
-one that matters when you are standing here deciding what to do.
+1. **Nothing moves on until the last check passes.** Scripts write `check.md`. You never do.
+2. **A clock running out is not proof of safety.** [Three kinds of clock, never one countdown](_shared/categories.md).
+3. **Say "cannot tell" when you cannot tell.** Never fill in a stop date nobody recorded.
+4. **Old or changed evidence can still warn. It can never clear.** Only a person accepts a change.
+5. **Patients stay on this machine.** No names, birthdays or record numbers in a case. No script checks that: you do. Runs are never committed.

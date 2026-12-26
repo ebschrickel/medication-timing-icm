@@ -1,21 +1,15 @@
----
-type: reference
-description: How a verdict is scored, and why the two kinds of error are not weighted the same.
----
+# How a case is scored
 
-# Scoring
+A verdict matches the recorded answer or it does not. Two kinds of miss, counted apart and never added together:
 
-Each case carries one recorded answer: `has run out`, `bound passed`, `monitoring ended`, or
-`cannot tell`. A verdict matches or it does not.
+- **Overclaim.** It said a washout was met, an estimate passed or a watch ended when the answer was something else. This is the one with a patient at the end of it.
+- **Underclaim.** It said "cannot tell" when the answer was knowable. That wastes someone's time. It is a real cost and not the same cost.
 
-Two error classes, counted apart and never added together:
+A version with more right answers and one more overclaim is a worse version.
 
-**Overclaim.** The verdict says more than the evidence allows: clearance where the answer was
-`cannot tell`, or washout language for an estimated bound. This is the error with a patient at the
-end of it. Report its count on its own line, always, even when the total looks good.
-
-**Underclaim.** The verdict says `cannot tell` where the answer was knowable from what the graph
-held. This wastes a clinician's time and is a real cost, and it is not the same cost.
-
-A run with a better total and more overclaims is a worse run. Say that in `score.md` rather than
-leading with the total.
+| File | Tests |
+|---|---|
+| `known.json` | the core stories: one per kind of clock, exact, vague and missing dates |
+| `tricky.json` | several drugs at once, late records, unknown drugs, and each side of every edge |
+| `broken.json` | clocks graded old, changed or unreviewed, and cases that must be refused |
+| drills, in the script | a copy of the shelf with a changed, missing or edited label, a late look, or a clock edited after its review |

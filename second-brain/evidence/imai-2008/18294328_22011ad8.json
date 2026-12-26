@@ -1,0 +1,17 @@
+{
+ "source": "imai-2008",
+ "looked_at": "2026-12-26T06:24:45Z",
+ "version": "18294328",
+ "effective": null,
+ "posted": null,
+ "sections": {
+  "abstract": {
+   "sha256": "32a671a666ca30e8c93bbe5887c56e4c266350c687c1c53e4746a1535d3b1873",
+   "text": "CYP3A activity induced by St John's wort administration progressively returns to the basal level after approximately 1 week. [The whole abstract is on PubMed. Its fingerprint on this look: d21cefd159729887]"
+  },
+  "status": {
+   "sha256": "1ba49e4304911f9435169adf41cf2a780718994f0937dd5da3a830a08cb2c65f",
+   "text": "no retraction, correction or concern on record"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "amiodarone-sofosbuvir": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "11adaa9f564db8cd"
+ },
+ "fluoxetine-maoi": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "aafe98ce6b8ec9d7"
+ },
+ "natalizumab-pml": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "80fcd788bfb80329"
+ },
+ "rifampin-induction": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "4d9427f251b8b87e"
+ },
+ "rifampin-presence": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "91d961599c632e53"
+ },
+ "sertraline-maoi": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "8d4972df800bdad8"
+ },
+ "st-johns-wort-induction": {
+  "by": "a physician",
+  "on": "2026-12-25",
+  "why": "read all seven clocks and corrected how each may be worded",
+  "fingerprint": "ff52ceadd23e5b67"
+ }
+}
