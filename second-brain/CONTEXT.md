@@ -47,6 +47,8 @@ Stage 02 looks at the live sources for the drugs in front of it, once a day each
 4. Copy `_templates/clock.md` to `clocks/DRUG-TOPIC.md` and fill in every field, with the exact words from the saved text. Then `python3 _tools/brain.py accept ID --by "..." --why "first version"`. It refuses if the words are not there.
 5. The new clock is a draft. It can warn at once, and clears nothing until someone qualified has read it and signed it with `python3 _tools/brain.py reviewed CLOCK --by "who" --why "what they checked"`. Never sign for them.
 
+**Left out on purpose:** selegiline is not in the MAO inhibitor group. A physician decided that on 2026-12-26. Do not add it. A question about it gets "nothing on the shelf", which means this folder does not know, not that no wait is needed.
+
 ## Check
 
 `python3 _tools/brain.py` rebuilds `_index.md` and fails if a clock is not exactly one kind, a quoted sentence is not in the accepted text, or saved evidence was edited. It catches mistakes and drift. It cannot stop someone who sets out to forge a record, so keep this folder in git, where every change has a name on it.
