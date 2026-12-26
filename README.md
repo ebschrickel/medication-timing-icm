@@ -55,5 +55,11 @@ you can run without us.
 
 ## Licence
 
-Not yet set. The owner has to choose one before anyone forks this in earnest; until then, treat it
-as all rights reserved. The method it is built on is MIT.
+[MIT](LICENSE). Fork it, change it, use it in your own work, commercially or not. The method it is
+built on is MIT too.
+
+**What the licence does not cover.** This is a method for reasoning about medication timing. It is
+not medical advice, it is not a medical device, and nothing in it has been validated for clinical
+use. The categories exist precisely because elapsed time is not evidence of safety, and a system
+that reports a cleared verdict is reporting what an interval says, not what is true of a patient.
+Anyone deploying this near real care is responsible for validating it there.
